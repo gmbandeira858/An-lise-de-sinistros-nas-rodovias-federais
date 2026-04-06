@@ -107,7 +107,7 @@ jupyter notebook notebooks/limpeza_dados.ipynb
  
 ## Observações
  
-- Os dados utilizados são de domínio público
+- Os dados utilizados são fictícios para fins de estudo e prática.
 - O recorte analisado corresponde a uma amostra do dataset completo
 - O dashboard foi desenvolvido com a identidade visual oficial das rodovias federais brasileiras
  

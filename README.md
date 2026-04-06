@@ -1,20 +1,20 @@
-# 🛣️ Análise de Sinistros nas Rodovias do Brasil
+# Análise de Sinistros nas Rodovias do Brasil
 
-Dashboard interativo desenvolvido para analisar o perfil dos acidentes registrados nas rodovias federais brasileiras, com foco na distribuição geográfica, causas e impacto humano.
+Dashboard interativo desenvolvido para analisar o perfil dos sinistros registrados nas rodovias federais brasileiras, com foco na distribuição geográfica, causas e impacto humano.
  
 ---
  
-## 📊 Visão Geral
+## Visão Geral
 
 O projeto consolida dados de sinistros rodoviários e os apresenta em um painel visual que permite identificar padrões por estado, região e causa do acidente.
  
 ---
  
-## 🔍 Métricas Apresentadas
+## Métricas Apresentadas
  
 | Indicador | Valor |
 |---|---|
-| Total de Acidentes | 500 |
+| Total de Sinistros | 500 |
 | Número de Mortes | 773 |
 | Total de Feridos | 1.279 |
 | Estado mais letal | AL |
@@ -22,16 +22,16 @@ O projeto consolida dados de sinistros rodoviários e os apresenta em um painel 
  
 ---
  
-## 🗺️ Funcionalidades do Dashboard
+## Detalhes técnicos
  
-- **Mapa coroplético** — distribuição de acidentes por estado brasileiro com gradiente de intensidade
-- **Gráfico de barras horizontal** — ranking das 10 principais causas de acidentes
+- **Mapa coroplético** — distribuição de sinistros por estado brasileiro com gradiente de intensidade
+- **Gráfico de barras horizontal** — ranking das 10 principais causas de sinistros
 - **Filtros interativos** — por Estado e por Região do Brasil
 - **KPIs dinâmicos** — atualizam conforme os filtros aplicados
  
 ---
  
-## 🚨 Principais Causas de Acidentes
+## Principais Causas de Sinistros
  
 1. Falta de atenção — 59 ocorrências
 2. Excesso de velocidade — 56
@@ -41,7 +41,7 @@ O projeto consolida dados de sinistros rodoviários e os apresenta em um painel 
  
 ---
  
-## 🧹 Pipeline de Dados
+## Pipeline de Dados
  
 ```
 Dados brutos (.csv)
@@ -59,7 +59,7 @@ Dashboard interativo
  
 ---
  
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
  
 - **Python** — limpeza e tratamento dos dados
 - **Pandas** — manipulação do DataFrame
@@ -67,7 +67,7 @@ Dashboard interativo
  
 ---
  
-## 📁 Estrutura do Repositório
+## Estrutura do Repositório
  
 ```
 📦 sinistros-rodovias-brasil
@@ -84,7 +84,7 @@ Dashboard interativo
  
 ---
  
-## ▶️ Como Reproduzir
+## Como Reproduzir
  
 1. Clone o repositório:
 ```bash
@@ -105,7 +105,7 @@ jupyter notebook notebooks/limpeza_dados.ipynb
  
 ---
  
-## 📌 Observações
+## Observações
  
 - Os dados utilizados são de domínio público
 - O recorte analisado corresponde a uma amostra do dataset completo
